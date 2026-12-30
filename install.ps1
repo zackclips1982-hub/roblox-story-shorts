@@ -13,6 +13,6 @@ $env:UV_LINK_MODE = 'copy'; $env:PYTHONUTF8 = '1'
 $ErrorActionPreference = 'Continue'
 $py = "$data\env\Scripts\python.exe"
 $works = $false; if (Test-Path $py) { & $py -c 'pass'; $works = $LASTEXITCODE -eq 0 }
-if (-not $works) { uv venv --clear --python 3.12 "$data\env"; if ($LASTEXITCODE) { Write-Host 'INSTALL FAILED: Python environment'; exit 1 } }
+if (-not $works) { uv venv --clear --managed-python --python 3.12 "$data\env"; if ($LASTEXITCODE) { Write-Host 'INSTALL FAILED: Python environment'; exit 1 } }
 & $py "$PSScriptRoot\setup.py" @args
 exit $LASTEXITCODE

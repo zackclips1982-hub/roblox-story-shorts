@@ -14,5 +14,5 @@ if [ "$(uname)" = Linux ] && ! ldconfig -p 2>/dev/null | grep -q 'libEGL.so.1'; 
   command -v apt-get >/dev/null && { $s apt-get update -qq && $s apt-get install -y -qq libegl1 libgl1 libgl1-mesa-dri; } || echo "Note: libEGL is missing and could not be installed automatically"
 fi
 py="$data/env/bin/python"
-"$py" -c pass 2>/dev/null || uv venv --clear --python 3.12 "$data/env"
+"$py" -c pass 2>/dev/null || uv venv --clear --managed-python --python 3.12 "$data/env"
 exec "$py" "$here/setup.py" "$@"

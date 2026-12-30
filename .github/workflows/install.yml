@@ -16,8 +16,9 @@ jobs:
     timeout-minutes: 45
     env:
       PYTHONUTF8: "1"
+      GALLIUM_DRIVER: llvmpipe
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Software OpenGL (Windows servers have no graphics driver)
         if: runner.os == 'Windows'
         shell: bash

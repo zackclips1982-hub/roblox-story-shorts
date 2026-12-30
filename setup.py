@@ -114,7 +114,8 @@ def main():
     for d in ('Shorts', 'drafts'): (SHORTS/d).mkdir(parents=True, exist_ok=True)
     cf = DATA/'config.json'; c = json.loads(cf.read_text('utf8')) if cf.exists() else {}; c.update(hw, version=V['version'], home=str(SHORTS), path=[str(DATA/'bin')]+[str(Path(p).parent) for p in {shutil.which('ffmpeg'), shutil.which('ffprobe')}]); cf.write_text(json.dumps(c, indent=1), 'utf8')
     step(6, 'Benchmark')
-    if subprocess.run([sys.executable, str(SKILL/'run.py'), 'benchmark']).returncode: fail('the graphics test did not run', 'update the graphics driver (OpenGL 3.3 is needed). On Linux also: sudo apt-get install -y libegl1 libgl1-mesa-dri')
+    rc = subprocess.run([sys.executable, str(SKILL/'run.py'), 'benchmark']).returncode
+    if rc: fail(f'the graphics test did not run (exit code {rc})', 'update the graphics driver (OpenGL 3.3 is needed). On Linux also: sudo apt-get install -y libegl1 libgl1-mesa-dri')
     step(7, 'Test video')
     if not a.no_test and subprocess.run([sys.executable, str(SKILL/'run.py'), 'selftest']).returncode: fail('the test video did not pass its checks', 'read the message above and docs/TROUBLESHOOTING.md in the repository')
     print(f'\nINSTALLED {V["version"]} in {time.time()-T0:.0f} s\nSKILL {SKILL/"SKILL.md"}\nPYTHON {sys.executable}\nVIDEOS {SHORTS}\nNEXT Read the SKILL file above and follow "make the next video".', flush=True)
