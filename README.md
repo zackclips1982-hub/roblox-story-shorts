@@ -55,7 +55,7 @@ It writes to `~/.roblox-story-shorts` (about 1.5 GB), `~/.claude/skills/roblox-s
 | Graphics | OpenGL 3.3, including ordinary laptop chips. Without a graphics chip it works but is very slow |
 | Memory, disk | 8 GB, 3 GB free |
 
-Developed and used on Windows. Linux and macOS installation is tested automatically with GitHub Actions, not in daily use.
+Developed and used on Windows. Clean installs on Windows and Linux are tested automatically with GitHub Actions. macOS support is written but **not verified yet**; reports are welcome.
 
 ## Speed
 
