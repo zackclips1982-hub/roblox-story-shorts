@@ -116,12 +116,16 @@ def update(check):
     import urllib.request, zipfile, io, ssl
     try: import certifi; ctx = ssl.create_default_context(cafile=certifi.where())
     except ImportError: ctx = None
-    get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'roblox-story-shorts'}), context=ctx, timeout=60).read()
-    I = json.loads((SKILL/'version.json').read_text('utf8')); tag = json.loads(get(f'https://api.github.com/repos/{I["repo"]}/releases/latest'))['tag_name']; num = lambda v: [int(x) for x in re.findall(r'\d+', v)]
+    ask = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'roblox-story-shorts'}), context=ctx, timeout=60)
+    I = json.loads((SKILL/'version.json').read_text('utf8')); num = lambda v: [int(x) for x in re.findall(r'\d+', v)]
+    try:
+        with ask(f'https://github.com/{I["repo"]}/releases/latest') as p: tag = p.geturl().rsplit('/', 1)[-1]  # the page forwards to the newest version
+    except OSError as e: sys.exit(f'UPDATE FAILED: GitHub could not be reached ({e}). Nothing was changed; try again later.')
+    if not re.fullmatch(r'v[\d.]+', tag): print('no release found'); return
     if num(tag) <= num(I['version']): print(f'up to date ({I["version"]})'); return
     print(f'{I["version"]} installed, {tag} available', flush=True)
     if check: return
-    d = DATA/'update'; shutil.rmtree(d, ignore_errors=True); zipfile.ZipFile(io.BytesIO(get(f'https://github.com/{I["repo"]}/archive/refs/tags/{tag}.zip'))).extractall(d)
+    d = DATA/'update'; shutil.rmtree(d, ignore_errors=True); zipfile.ZipFile(io.BytesIO(ask(f'https://github.com/{I["repo"]}/archive/refs/tags/{tag}.zip').read())).extractall(d)
     sys.exit(subprocess.run([sys.executable, str(next(d.glob('*/setup.py')))]).returncode)
 
 def fix_cameras(V, log=print):
