@@ -1,0 +1,23 @@
+{
+ "kid":     {"skin":"ffb27a","hair_style":"curly","hair":"5a2f1c","top":"2f8f83","top_mat":"knit","collar":"2f8f83","pants":"5b4632","shoes":"8a3324"},
+ "girl":    {"skin":"f6c9a0","hair_style":"ponytail","hair":"d9a441","top":"d2574a","top_mat":"knit","collar":"f1e6d0","pants":"3d4f78","shoes":"f0ece0"},
+ "sister":  {"skin":"ffc391","hair_style":"bob","hair":"6b2a1c","top":"e7b93d","top_mat":"knit","collar":"fff3d6","pants":"7a4b86","skirt":"7a4b86"},
+ "friend":  {"skin":"8a5636","hair_style":"short","hair":"1d1513","top":"3a66b0","top_mat":"stripes","stripe":1,"collar":"f1ead8","pants":"3b3b44"},
+ "bully":   {"skin":"f2bd94","hair_style":"side","hair":"26201f","top":"33363f","top_mat":"fabric","collar":"b8332c","vest":"7a1f22","pants":"2a2c35"},
+ "mom":     {"skin":"ffbf8f","hair_style":"bun","hair":"4b2a1e","top":"6fa58c","top_mat":"fabric","collar":"f4ead6","pants":"47586b","apron":"f0dfbd"},
+ "dad":     {"skin":"f3b486","hair_style":"side","hair":"6a3a1f","face":"beard","top":"a63c2c","top_mat":"vstripes","collar":"a63c2c","pants":"34405a"},
+ "grandma": {"skin":"f8d3b4","hair_style":"bun","hair":"dcdcdf","face":"old blush","top":"7b4f8f","top_mat":"knit","collar":"efe4f2","pants":"5a3d63","skirt":"5a3d63"},
+ "oldman":  {"skin":"f7cdb0","hair_style":"oldman","hair":"ececec","face":"old blush","top":"5a3524","top_mat":"knit","collar":"f7f3ea","tie":"8c3a2c","pants":"6d7079"},
+ "teacher": {"skin":"f5d0ab","hair_style":"bun","hair":"7d4a34","top":"61672f","top_mat":"fabric","collar":"efe6d3","buttons":"d9b65a","pants":"25252b"},
+ "mayor":   {"skin":"f1c39d","hair_style":"side","hair":"2a2020","face":"beard","hat":"tophat","hat_color":"23263a","top":"23263a","top_mat":"fabric","collar":"f7f3ea","tie":"b3262a","pants":"3a3c4c"},
+ "sheriff": {"skin":"efb78e","hair_style":"short","hair":"513220","hat":"police","hat_color":"2b3f8a","top":"2b49a8","top_mat":"fabric","collar":"2b49a8","buttons":"e0b030","pants":"1d2450"},
+ "chef":    {"skin":"7a4a2e","hair_style":"short","hair":"1a1312","hat":"chef","hat_color":"f7f4ec","top":"f3efe4","top_mat":"fabric","collar":"c23b30","buttons":"c23b30","pants":"3a3a40"},
+ "worker":  {"skin":"f0b58a","hair_style":"none","face":"beard","hat":"cap","hat_color":"cf7a22","top":"cf7a22","top_mat":"fabric","collar":"3a4b63","pants":"3a4b63"},
+ "nurse":   {"skin":"f8d2b0","hair_style":"long","hair":"3a2119","top":"f4f4f0","top_mat":"fabric","collar":"f4f4f0","pants":"2e8c8c"},
+ "stranger":{"skin":"e8c6a4","hair_style":"long","hair":"17151b","hat":"tophat","hat_color":"17151b","top":"1c1b22","top_mat":"fabric","collar":"1c1b22","pants":"15151a"},
+ "wrongkid":{"kind":"uncanny","skin":"f0b48c","hair_style":"bowl","hair":"7c3f1d","top":"e2b63c","top_mat":"stripes","stripe":0,"collar":"f4f1e6","pants":"23253a"},
+ "extra1":  {"skin":"f4c9a4","hair_style":"side","hair":"dcb54c","top":"3f7f4a","top_mat":"stripes","stripe":1,"collar":"f2ecdc","pants":"4a4440"},
+ "extra2":  {"skin":"6e412a","hair_style":"curly","hair":"17110f","top":"3465a4","top_mat":"stripes","stripe":1,"collar":"f2ecdc","pants":"33363f"},
+ "extra3":  {"skin":"ffc99b","hair_style":"bob","hair":"7a2f1d","top":"8f2430","top_mat":"knit","collar":"f7f3ea","tie":"5c1a20","pants":"2b2b33"},
+ "extra4":  {"skin":"f7d6b7","hair_style":"long","hair":"e3c05c","top":"c46a8b","top_mat":"knit","collar":"c46a8b","pants":"41506b"}
+}

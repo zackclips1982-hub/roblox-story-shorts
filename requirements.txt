@@ -1,0 +1,15 @@
+numpy==2.6.0
+scipy==1.18.1
+pillow==13.0.0
+soundfile==0.14.0
+moderngl==5.13.0
+glcontext==3.3.0
+kokoro-onnx==0.7.0
+onnxruntime==1.32.0
+faster-whisper==1.2.1
+ctranslate2==4.9.5
+av==19.1.0
+phonemizer==3.6.0
+espeakng-loader==0.2.4
+huggingface-hub==2.8.0
+tokenizers==0.23.3

@@ -1,0 +1,6 @@
+{"title":"Self Test","lines":[
+{"say":"In this town,| the test always works.","mood":"calm","shots":[
+ {"set":"street","light":"day","cam":{"shot":"full","yaw":10},"cast":[["kid",[0,0,0],0,"wave","smile"]],"sfx":["pop"]},
+ {"cam":{"shot":"close","yaw":-12},"cast":[["kid",[0,0,0],0,"idle","happy"]]}]},
+{"say":"Then I am ready!","by":"kid","shots":[{"set":"class","cam":{"shot":"mid","yaw":12},"cast":[["kid",[0,0,3],0,"cheer","laugh"]],"sfx":["ding"]}]}
+]}

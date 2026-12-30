@@ -1,0 +1,110 @@
+{"title":"Everybody Gets One Lie","premise":"In a town where each person may lie once in life and a bell rings when they do, a father hides a lie inside the nine o'clock chime.",
+"cast":{"keeper":{"skin":"cfd2cf","hair_style":"long","hair":"e4e6ea","hat":"tophat","hat_color":"1b2230","top":"1b2230","top_mat":"fabric","collar":"3a4358","buttons":"c9a24a","pants":"12151d"},
+"mum":{"skin":"ffc391","hair_style":"long","hair":"6b2a1c","top":"35507e","top_mat":"fabric","collar":"f7f3ea","buttons":"e0b030","pants":"f0ece0"}},
+"lines":[
+{"say":"In this town,| everybody gets one lie.| Just one,| for your whole life.","mood":"calm","shots":[
+ {"set":"square","light":"day","cam":{"shot":"wide","on":[0,11,-20],"cover":26,"pitch":-6,"move":"down"},"props":[["bird",[5,14,-12],-90,{"to":[-5,16,-12]}]]},
+ {"cam":{"shot":"full","on":1,"yaw":6},"cast":[["extra1",[-2.6,0,-2],8,"talk","smile"],["kid",[0,0,0],0,"wave","smile"],["grandma",[2.7,0,-2],-8,"idle","happy"],["sheriff",[-4.6,0,-4.5],10,"idle","neutral"],["nurse",[4.8,0,-4.5],-10,"wave","smile"]]},
+ {"cam":{"shot":"close","yaw":-14,"move":"whip"},"cast":[["kid",[0,0,0],0,"pointup","determined"]]},
+ {"cam":{"shot":"mid","yaw":16},"cast":[["oldman",[0,0,0],0,"no","worried"],["girl",[-2.6,0,-1.6],20,"idle","awe"]]}]},
+{"say":"When you tell it,| the big bell rings,| and everybody knows.","shots":[
+ {"cam":{"shot":"face","yaw":10},"cast":[["bully",[0,0,2],0,"shrug","smug"]]},
+ {"cam":{"shot":"mid","on":[0,14.4,-18],"cover":9,"pitch":-4,"move":"shake"},"fx":"shake","sfx":["bong"]},
+ {"cam":{"shot":"full","on":0,"yaw":-8},"cast":[["bully",[0,0,2],0,"shake","shock"],["teacher",[-2.7,0,-.5],55,"point","shock"],["sheriff",[2.8,0,-.5],-55,"point","angry"],["extra3",[-1.5,0,-3.5],10,"cover","shock"],["friend",[1.7,0,-3.5],-10,"laugh","laugh"]]}]},
+{"say":"The chef wasted his| on the word delicious.","mood":"funny","shots":[
+ {"set":"kitchen","cam":{"shot":"mid","yaw":12},"cast":[["chef",[-1.8,0,-3.1],0,"hold","happy"]],"props":[["pancakes",[-1.8,2.5,-0.4],0,{"n":4}]]},
+ {"cam":{"shot":"close","yaw":-12},"cast":[["chef",[-1.8,0,-3.1],0,"siteat","scared"]],"fx":"shake","sfx":["bong","chomp"]}]},
+{"say":"The mayor used his| to say he loves babies.","shots":[
+ {"set":"square","cam":{"shot":"mid","yaw":-10},"cast":[["mayor",[0,0,0],0,"cheer","happy"],["mom",[2.9,0,-1],-25,"hold","smile"]]},
+ {"cam":{"shot":"close","yaw":10,"move":"shake"},"cast":[["mayor",[0,0,0],0,"shake","worried"]],"fx":"shake","sfx":["bong"]}]},
+{"say":"But if you ever tell a second one,| the Bell Keeper comes,| and nobody sees you again.","mood":"scary","shots":[
+ {"set":"street","light":"night","cam":{"shot":"mid","yaw":14},"cast":[["worker",[0,0,0],0,"lookaround","scared"]],"sfx":["sting"]},
+ {"cam":{"shot":"wide","on":0,"yaw":4,"pitch":-3,"cover":10},"cast":[["keeper",[0,0,-9],0,"walk","neutral",{"to":[0,0,-6.5],"yaw":0,"scale":1.55}]],"sfx":["boom","steps"]},
+ {"cam":{"shot":"mid","on":[0,1.2,0],"yaw":20,"pitch":22,"cover":6.5},"props":[["cylinder",[0,0.4,0],0,{"size":[1.6,0.8,1.6],"color":"cf7a22"}],["block",[0.15,0.12,0.9],10,{"size":[1.3,0.14,0.9],"color":"a85c14","mat":"fabric","r":0.06}]],"fx":["leaves"],"sfx":["wind"]}]},
+{"say":"I'm ten,| and I've still got mine.","mood":"warm","shots":[
+ {"set":"porch","light":"day","cam":{"shot":"mid","yaw":-12},"cast":[["kid",[0,0,3],0,"wave","smile"]],"sfx":["pop"]},
+ {"cam":{"shot":"close","yaw":12},"cast":[["kid",[0,0,3],0,"hipsy","smug"]]}]},
+{"say":"My mom works on a ship,| way out at sea.","shots":[
+ {"set":"living","cam":{"shot":"insert","on":[0,3.1,0.6],"yaw":8,"pitch":12,"cover":4.4},"cast":[["mum",[0,1.05,0],0,"wave","happy",{"scale":0.42}]],"props":[["block",[0,3.15,-0.5],0,{"size":[2.9,3.5,0.15],"color":"8fc7ea"}],["block",[0,1.3,-0.4],0,{"size":[3.4,0.35,0.5],"color":"6d3a1f","mat":"wood"}],["block",[0,5,-0.4],0,{"size":[3.4,0.35,0.5],"color":"6d3a1f","mat":"wood"}],["block",[-1.6,3.15,-0.4],0,{"size":[0.35,3.9,0.5],"color":"6d3a1f","mat":"wood"}],["block",[1.6,3.15,-0.4],0,{"size":[0.35,3.9,0.5],"color":"6d3a1f","mat":"wood"}]]},
+ {"cam":{"shot":"mid","yaw":-14},"cast":[["kid",[0,0,0.6],0,"hug","smile"]],"props":[["poster",[0,0.5,0.1],0,{"hand":[0,"both"],"text":"MOM","color":"8fc7ea","ink":"1d3557","size":[1.8,1.5]}]]}]},
+{"say":"And every single night,| my dad tucks me in| and says the same thing.","shots":[
+ {"set":"bedroom","light":"bedtime","cam":{"shot":"full","on":[-1.6,2.8,-4.4],"yaw":18,"pitch":14,"cover":8.5},"cast":[["dad",[0.2,0,-4.2],-90,"idle","smile"],["kid",[-3.2,1.95,-5.2],0,"lie","smile"]],"props":[["blanket",[-3.2,2.55,-3.3],0]]},
+ {"cam":{"shot":"close","on":0,"yaw":0,"pitch":58,"shift":[0,0.4,0.5]},"cast":[["kid",[-3.2,1.95,-5.2],0,"lie","happy"]],"props":[["blanket",[-3.2,2.55,-3.3],0]]},
+ {"cam":{"shot":"close","yaw":24},"cast":[["dad",[0.2,0,-4.2],-60,"lookdown","smile"]]}]},
+{"say":"She'll be home by winter.","by":"dad","shots":[{"cam":{"shot":"face","yaw":16},"cast":[["dad",[0.2,0,-4.2],-50,"idle","smile"]]}]},
+{"say":"Then the clock strikes nine.| Bong!","shots":[
+ {"set":"square","light":"night","cam":{"shot":"mid","on":[0,14.4,-18],"cover":11,"pitch":-5}},
+ {"cam":{"shot":"mid","on":[0,14.4,-18],"cover":6,"pitch":-2,"move":"shake"},"fx":"shake","sfx":["bong"]}]},
+{"say":"Every night.| Always right at nine.","shots":[
+ {"set":"bedroom","light":"bedtime","cam":{"shot":"close","on":0,"yaw":0,"pitch":58,"shift":[0,0.4,0.5]},"cast":[["kid",[-3.2,1.95,-5.2],0,"lie","sleep"]],"props":[["blanket",[-3.2,2.55,-3.3],0]]},
+ {"cam":{"shot":"insert","on":[0.3,5.5,-8.6],"cover":4.4,"yaw":-6},"props":[["clock",[0.3,5.5,-8.6],0,{"hour":9}]],"sfx":["click"]}]},
+{"say":"I never thought about that,| until the night it snowed.","mood":"sad","pause":0.35,"shots":[
+ {"cam":{"shot":"mid","yaw":-16},"cast":[["kid",[1,0,-3],0,"think","neutral"]]},
+ {"set":"square","light":"night","cam":{"shot":"wide","on":0,"yaw":8,"pitch":5},"cast":[["kid",[0,0,-1],0,"lookup","awe"]],"fx":"snow","sfx":["wind"]}]},
+{"say":"The clock tower froze solid.| It couldn't ring at all.","shots":[
+ {"cam":{"shot":"mid","on":[0,14.4,-18],"cover":9,"pitch":-5},"props":[["block",[-1.2,12.1,-17.2],0,{"size":[0.5,1.8,0.4],"color":"cfe8f7","mat":"metal","r":0.15}],["block",[0.1,11.8,-17.2],0,{"size":[0.6,2.4,0.4],"color":"dff1fb","mat":"metal","r":0.15}],["block",[1.3,12.2,-17.2],0,{"size":[0.45,1.5,0.4],"color":"cfe8f7","mat":"metal","r":0.15}]],"fx":"snow","sfx":["shine"]},
+ {"cam":{"shot":"mid","yaw":-12},"cast":[["worker",[0,0,0],0,"shrug","sad"],["mayor",[-2.8,0,-1.5],20,"lookup","worried"]],"fx":"snow"}]},
+{"say":"Dad pulled up my blanket.| He looked so tired.","shots":[
+ {"set":"bedroom","light":"bedtime","cam":{"shot":"full","on":[-1.6,2.8,-4.4],"yaw":22,"pitch":16,"cover":8},"cast":[["dad",[-0.2,0,-4.2],-90,"reach","tired"],["kid",[-3.2,1.95,-5.2],0,"lie","neutral"]],"props":[["blanket",[-3.2,2.55,-3.3],0]]},
+ {"cam":{"shot":"close","yaw":18},"cast":[["dad",[0.2,0,-4.2],-50,"idle","tired"]]}]},
+{"say":"She'll be home by winter.","by":"dad","pause":0.3,"shots":[{"cam":{"shot":"face","yaw":14,"amount":1.6},"cast":[["dad",[0.2,0,-4.2],-50,"idle","sad"]]}]},
+{"say":"Bong!","pause":0.35,"shots":[{"set":"square","light":"night","cam":{"shot":"mid","on":[0,14.4,-18],"cover":7,"pitch":-4,"move":"shake"},"fx":["shake","flash","snow"],"sfx":["bong","boom"]}]},
+{"say":"Dad's face went white.| The clock was frozen.| That wasn't the clock.","mood":"tense","shots":[
+ {"set":"bedroom","light":"bedtime","cam":{"shot":"face","yaw":12},"cast":[["dad",[0.2,0,-4.2],-50,"idle","shock",{"wear":{"skin":"f3e3d6"}}]],"sfx":["heart"]},
+ {"cam":{"shot":"close","on":0,"yaw":0,"pitch":52,"shift":[0,0.4,0.5]},"cast":[["kid",[-3.2,1.95,-5.2],0,"lie","shock"]],"props":[["blanket",[-3.2,2.55,-3.3],0]]},
+ {"cam":{"shot":"mid","on":[0,1],"yaw":4},"cast":[["dad",[1.2,0,-3],-35,"cover","scared"],["kid",[-1.4,0,-3],35,"idle","worried"]],"sfx":["heart"]}]},
+{"say":"There was no ship.| There never was.","mood":"sad","pause":0.4,"shots":[
+ {"cam":{"shot":"insert","on":[0,2.9,0],"cover":4.6,"yaw":10,"pitch":10},"props":[["poster",[0,2.9,0],0,{"text":"MOM","color":"8fc7ea","ink":"1d3557","size":[2.6,2.2],"roll":7}]]},
+ {"cam":{"shot":"close","yaw":-10},"cast":[["kid",[-1.4,0,-3],20,"idle","cry"]]}]},
+{"say":"He'd been hiding his lie| inside the nine o'clock bell,| every single night,| for a whole year.","shots":[
+ {"light":"memory","cam":{"shot":"close","yaw":18},"cast":[["dad",[0.2,0,-4.2],-50,"lookaround","worried"]]},
+ {"set":"square","light":"memory","cam":{"shot":"mid","on":[0,14.4,-18],"cover":8,"pitch":-4,"move":"shake"},"sfx":["bong"]},
+ {"set":"bedroom","light":"memory","cam":{"shot":"mid","yaw":160,"back":true},"cast":[["dad",[-5,0,3],-90,"walk","sad",{"to":[-6.4,0,3],"yaw":-90}]]},
+ {"set":"living","cam":{"shot":"mid","yaw":12,"pitch":10},"cast":[["dad",[0,0.3,-4.6],0,"sitshake","cry"]]}]},
+{"say":"Knock.| Knock.| Knock.","mood":"scary","pause":0.3,"shots":[
+ {"set":"living","light":"dim","cam":{"shot":"mid","on":[-4,3,-1],"cover":7.4,"yaw":8},"props":[["door",[-4,0,-1.5],0]],"sfx":[["thud",0,1.2]]},
+ {"cam":{"shot":"mid","on":[-4,3.2,-1],"cover":5,"yaw":-6},"props":[["door",[-4,0,-1.5],0]],"sfx":[["thud",0,1.3]]},
+ {"cam":{"shot":"insert","on":[-3.4,3,-1],"cover":2.8,"yaw":4},"props":[["door",[-4,0,-1.5],0]],"fx":"shake","sfx":[["slam",0,1.2]]}]},
+{"say":"The Bell Keeper had to bend down| to fit through our door.","shots":[
+ {"light":"dim","cam":{"shot":"full","on":0,"yaw":16,"pitch":-4,"cover":6.4},"cast":[["keeper",[-4,0,-2.6],0,"pick","neutral",{"to":[-3.6,0,0],"yaw":10,"scale":1.55}]],"props":[["door",[-4,0,-3],0,{"open":1.5}]],"sfx":["creak"]},
+ {"cam":{"shot":"mid","on":0,"yaw":-10,"pitch":-14},"cast":[["keeper",[-3.4,0,0],10,"idle","neutral",{"scale":1.55}]],"sfx":["boom"]}]},
+{"say":"Three hundred| and sixty-five lies.","by":"keeper","color":"purple","shots":[
+ {"cam":{"shot":"face","yaw":8,"pitch":-6},"cast":[["keeper",[-3.4,0,0],10,"idle","angry",{"scale":1.55}]]},
+ {"cam":{"shot":"mid","on":0,"yaw":-14},"cast":[["dad",[2.2,0,0.4],-20,"shake","scared"],["kid",[4.4,0,-0.6],-25,"cover","scared"]]}]},
+{"say":"He reached for my dad.| And Dad didn't even run.| He just looked at me.","shots":[
+ {"cam":{"shot":"full","on":[0,1],"yaw":0,"pitch":6},"cast":[["keeper",[-3.2,0,0],62,"reach","angry",{"scale":1.45}],["dad",[2,0,0.3],-60,"idle","sad"]],"sfx":["riser"]},
+ {"cam":{"shot":"mid","yaw":18},"cast":[["dad",[2,0,0.3],-20,"idle","closed"]]},
+ {"cam":{"shot":"face","yaw":-8},"cast":[["dad",[2,0,0.3],30,"idle","happycry"]]}]},
+{"say":"I'm sorry, buddy.","by":"dad","pause":0.3,"shots":[{"cam":{"shot":"face","yaw":6},"cast":[["dad",[2,0,0.3],30,"idle","cry"]]}]},
+{"say":"So I jumped in front of him.","mood":"tense","shots":[{"cam":{"shot":"full","on":0,"yaw":14,"move":"whip"},"cast":[["kid",[1.2,0,1.6],-30,"jump","determined",{"to":[0.2,0,1.6],"yaw":-30}],["dad",[2.6,0,-0.4],-30,"idle","shock"],["keeper",[-4,0,-0.6],60,"reach","angry",{"scale":1.45}]],"sfx":["whoosh"]}]},
+{"say":"He never lied!| Mom came home today!| I saw her!","by":"kid","color":"yellow","shots":[
+ {"cam":{"shot":"close","yaw":14},"cast":[["kid",[0.2,0,1.6],-20,"panic","rage"],["dad",[2.6,0,-0.4],-20,"idle","shock"]]},
+ {"cam":{"shot":"mid","on":0,"yaw":10,"pitch":-12},"cast":[["keeper",[-3.2,0,0],15,"idle","shock",{"scale":1.45}]]},
+ {"cam":{"shot":"face","yaw":-10},"cast":[["kid",[0.2,0,1.6],-10,"idle","cry"]]}]},
+{"say":"Bong!| My one and only lie,| gone.","mood":"sad","pause":0.35,"shots":[
+ {"set":"square","light":"night","cam":{"shot":"mid","on":[0,14.4,-18],"cover":6.4,"pitch":-3,"move":"shake"},"fx":["shake","flash","snow"],"sfx":["bong"]},
+ {"set":"living","light":"dim","cam":{"shot":"mid","yaw":-14},"cast":[["kid",[0.2,0,1.6],-10,"shake","worried"],["dad",[2.8,0,-0.4],-30,"cover","cry"]]},
+ {"cam":{"shot":"face","yaw":8},"cast":[["kid",[0.2,0,1.6],-10,"idle","closed"]]}]},
+{"say":"The Bell Keeper looked at me| for a really long time.","shots":[
+ {"cam":{"shot":"close","yaw":10,"pitch":-8},"cast":[["keeper",[-3.2,0,0],25,"lookdown","neutral",{"scale":1.45}]]},
+ {"cam":{"shot":"full","on":[0,1],"yaw":2,"pitch":8},"cast":[["keeper",[-3,0,-0.2],60,"idle","neutral",{"scale":1.45}],["kid",[1.6,0,0.4],-60,"lookup","determined"]]}]},
+{"say":"He looked at the cups on our table.| Two.| Not three.","shots":[
+ {"cam":{"shot":"close","yaw":-22,"pitch":-4},"cast":[["keeper",[-3.2,0,0],35,"lookdown","sad",{"scale":1.45}]]},
+ {"light":"cozy","cam":{"shot":"insert","on":[0,1.5,-2.6],"cover":3.6,"pitch":26,"yaw":10},"props":[["cylinder",[-0.6,1.45,-2.6],0,{"size":[0.55,0.7,0.55],"color":"c8483c"}],["cylinder",[0.6,1.45,-2.4],0,{"size":[0.55,0.7,0.55],"color":"3f7f86"}]]},
+ {"light":"dim","cam":{"shot":"face","yaw":10,"pitch":-4},"cast":[["keeper",[-3.2,0,0],15,"idle","closed",{"scale":1.45}]]}]},
+{"say":"Then he let go of my dad,| and he walked out into the snow.","mood":"warm","shots":[
+ {"cam":{"shot":"mid","on":0,"yaw":-12},"cast":[["dad",[2,0,0.3],-10,"idle","awe"],["kid",[4,0,0.9],-30,"hug","worried"]]},
+ {"set":"porch","light":"night","cam":{"shot":"full","on":0,"yaw":168,"back":true,"cover":9},"cast":[["keeper",[0,0,3],0,"walk","neutral",{"to":[0,0,5],"yaw":0,"scale":1.45}]],"fx":"snow","sfx":["steps","wind"]}]},
+{"say":"Why would you waste it on me?","by":"dad","shots":[{"set":"living","light":"cozy","cam":{"shot":"close","yaw":10},"cast":[["dad",[1.4,0,0.6],-15,"idle","cry"]]}]},
+{"say":"I didn't waste it, I said.| I was saving it| for something good.","pause":0.45,"shots":[
+ {"cam":{"shot":"close","yaw":-12},"cast":[["kid",[-1,0,0.8],20,"no","smile"]]},
+ {"cam":{"shot":"mid","on":[0,1],"yaw":0},"cast":[["kid",[-1.1,0,0.8],60,"hug","happycry"],["dad",[1.3,0,0.6],-60,"hug","cry"]]},
+ {"cam":{"shot":"face","yaw":10},"cast":[["kid",[-1,0,0.8],10,"idle","happycry"]],"sfx":["sparkle"]}]},
+{"say":"At the gate,| the Bell Keeper turned around.","mood":"calm","shots":[
+ {"set":"porch","light":"night","cam":{"shot":"full","on":0,"yaw":160,"back":true,"cover":7.4},"cast":[["keeper",[0,0,8],0,"idle","neutral",{"scale":1.45}]],"fx":"snow","sfx":["wind"]},
+ {"cam":{"shot":"mid","yaw":-10,"pitch":-6},"cast":[["keeper",[0,0,7],180,"idle","neutral",{"scale":1.45}]],"fx":"snow"}]},
+{"say":"I believe you, kid.","by":"keeper","color":"purple","pause":0.5,"shots":[{"cam":{"shot":"face","yaw":10,"pitch":-4,"amount":1.6},"cast":[["keeper",[0,0,7],180,"idle","smile",{"scale":1.45}]],"fx":"snow"}]},
+{"say":"And the bell| rang.","pause":1.3,"shots":[
+ {"set":"porch","light":"night","cam":{"shot":"close","yaw":-10},"cast":[["kid",[0,0.7,-3],0,"idle","awe"]],"fx":"snow"},
+ {"set":"square","light":"night","cam":{"shot":"wide","on":[0,13,-19],"cover":15,"pitch":-5,"move":"out"},"fx":["snow"],"sfx":["bong","sparkle"]}]}
+]}
